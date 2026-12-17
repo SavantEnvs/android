@@ -1,0 +1,4 @@
+lodash	/data/app/vendor/lodash.mjs
+lib/	./lib/
+/data/app/pkg/	lodash	./alt/lodash.mjs
+lodash	/data/app/pkg/x.mjs

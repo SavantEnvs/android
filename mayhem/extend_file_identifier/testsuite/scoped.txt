@@ -1,0 +1,1 @@
+tns_modules/@scope/pkg-name/lib/a.b_c$d

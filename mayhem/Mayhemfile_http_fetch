@@ -1,0 +1,10 @@
+project: savantenvs/android
+target: http_fetch
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http_fetch/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_http_fetch
+    libfuzzer: true
+    timeout: 5

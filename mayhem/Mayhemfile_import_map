@@ -1,0 +1,10 @@
+project: savantenvs/android
+target: import_map
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/import_map/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_import_map
+    libfuzzer: true
+    timeout: 5

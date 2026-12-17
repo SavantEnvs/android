@@ -1,0 +1,5 @@
+200
+application/json
+https://cdn.example.com/other/mod.json
+"cache","storage"
+{"a":1}

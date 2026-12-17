@@ -1,0 +1,5 @@
+# Build trees written by mayhem/build.sh (removed by `git clean -ffdX`).
+/build-fuzz/
+/build-test/
+/out/
+/fuzz_*
