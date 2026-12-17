@@ -1,0 +1,2 @@
+app/	https://cdn.example.com/app/
+lib/x.mjs	/data/app/main.mjs

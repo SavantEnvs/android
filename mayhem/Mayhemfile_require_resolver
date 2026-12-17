@@ -1,0 +1,10 @@
+project: savantenvs/android
+target: require_resolver
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/require_resolver/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_require_resolver
+    libfuzzer: true
+    timeout: 5

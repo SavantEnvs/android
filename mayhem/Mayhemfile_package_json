@@ -1,0 +1,10 @@
+project: savantenvs/android
+target: package_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/package_json/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_package_json
+    libfuzzer: true
+    timeout: 5

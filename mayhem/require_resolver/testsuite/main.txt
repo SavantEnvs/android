@@ -1,0 +1,3 @@
+pkg
+sub
+{"main":"lib/main.js"}

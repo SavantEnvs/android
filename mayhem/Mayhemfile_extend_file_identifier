@@ -1,0 +1,10 @@
+project: savantenvs/android
+target: extend_file_identifier
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/extend_file_identifier/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_extend_file_identifier
+    libfuzzer: true
+    timeout: 5
