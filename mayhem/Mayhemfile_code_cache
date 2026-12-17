@@ -1,0 +1,10 @@
+project: savantenvs/android
+target: code_cache
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/code_cache/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_code_cache
+    libfuzzer: true
+    timeout: 5

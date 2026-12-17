@@ -1,0 +1,10 @@
+project: savantenvs/android
+target: v8_flags
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/v8_flags/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_v8_flags
+    libfuzzer: true
+    timeout: 5

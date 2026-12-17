@@ -1,0 +1,5 @@
+https://User@CDN.Example.com:443/a/../b/mod.js?t=123&v=1#frag
+s:t
+d:/b/
+p:/keep/
+a:https://cdn.example.com/
